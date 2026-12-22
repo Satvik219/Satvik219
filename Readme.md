@@ -17,15 +17,16 @@ A food delivery application featuring online payments, order management, and del
 ### 🛡️ [ThreatCast-AI](https://github.com/Satvik219/ThreatCast-AI)
 An AI-powered cybersecurity project focused on threat prediction, explainable insights, and attack analysis.
 
-### 📋 [ReqSphere-AI](https://github.com/Satvik219/ReqSphere-AI)
-An AI-powered requirements intelligence platform for analyzing requirements, tracking evidence, and identifying gaps and risks.
+### 💼 [VentureBid](https://github.com)
+An AI-powered startup and software marketplace where founders connect with investors for funding and partnerships, featuring real-time Socket.IO bidding auctions and a citation-backed RAG assistant.
+
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,js,react,nodejs,express,mongodb,mysql,postgres,redis,docker,aws,git,github,vscode,solidity&perline=8" alt="Tech Stack and Development Tools" />
+  <img src="https://skillicons.dev/icons?i=c,java,python,js,react,nodejs,express,mongodb,mysql,postgres,redis,RAG, pgvector, BullMQ,Socket.IO,docker,aws,git,github&perline=8" alt="Tech Stack and Development Tools" />
 </p>
 
 ### 💻 Languages
@@ -34,7 +35,6 @@ An AI-powered requirements intelligence platform for analyzing requirements, tra
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
 </p>
 
 ### 🌐 Frontend & Backend
@@ -64,15 +64,12 @@ An AI-powered requirements intelligence platform for analyzing requirements, tra
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Blockchain" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
 </p>
 
 ### 🔧 Developer Tools
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
 **Developer Tools**
