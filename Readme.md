@@ -26,7 +26,7 @@ An AI-powered startup and software marketplace where founders connect with inves
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,python,js,react,nodejs,express,mongodb,mysql,postgres,redis,RAG, pgvector, BullMQ,Socket.IO,docker,aws,git,github&perline=8" alt="Tech Stack and Development Tools" />
+  <img src="https://skillicons.dev/icons?i=c,java,python,js,react,nodejs,express,mongodb,mysql,postgres,redis,docker,aws,git,github&perline=8" alt="Tech Stack and Development Tools" />
 </p>
 
 ### 💻 Languages
@@ -50,6 +50,8 @@ An AI-powered startup and software marketplace where founders connect with inves
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=graphql&logoColor=white" alt="LangGraph" />
+    <img src="https://shields.io" alt="RAG" />
+  
 </p>
 
 ### 🗄️ Databases & Caching
@@ -58,6 +60,8 @@ An AI-powered startup and software marketplace where founders connect with inves
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+    <img src="https://shields.io" alt="pgvector" />
+  
 </p>
 
 ### ☁️ Cloud, Containers & Blockchain
